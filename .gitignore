@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+data/ratings_stream.dat
+data/*.zip

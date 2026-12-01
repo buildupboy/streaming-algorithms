@@ -1,0 +1,204 @@
+[done] env_data.json (2s)
+data: {'n_events': 1000209, 'n_users': 6040, 'n_movies': 3706, 'n_user_days': 22814}
+[done] main_bloom.json (31s)
+[done] main_cms.json (47s)
+[done] main_hll.json (20s)
+[done] main_reservoir.json (20s)
+  bloom bpe=2  k=1  fpr=0.39433 theory=0.39347 0.3s
+  bloom bpe=2  k=2  fpr=0.39953 theory=0.39958 0.4s
+  bloom bpe=2  k=3  fpr=0.46922 theory=0.46886 0.6s
+  bloom bpe=2  k=4  fpr=0.55909 theory=0.55897 0.7s
+  bloom bpe=2  k=5  fpr=0.65188 theory=0.65165 0.8s
+  bloom bpe=2  k=6  fpr=0.73646 theory=0.73608 0.9s
+  bloom bpe=2  k=7  fpr=0.80676 theory=0.80683 1.0s
+  bloom bpe=2  k=8  fpr=0.86345 theory=0.86253 1.1s
+  bloom bpe=2  k=10 fpr=0.93468 theory=0.93463 1.3s
+  bloom bpe=2  k=12 fpr=0.96983 theory=0.97066 1.5s
+  bloom bpe=4  k=1  fpr=0.22259 theory=0.22120 0.3s
+  bloom bpe=4  k=2  fpr=0.15529 theory=0.15482 0.4s
+  bloom bpe=4  k=3  fpr=0.14816 theory=0.14689 0.6s
+  bloom bpe=4  k=4  fpr=0.16006 theory=0.15966 0.7s
+  bloom bpe=4  k=5  fpr=0.18457 theory=0.18491 0.8s
+  bloom bpe=4  k=6  fpr=0.21832 theory=0.21983 0.9s
+  bloom bpe=4  k=7  fpr=0.26224 theory=0.26284 1.0s
+  bloom bpe=4  k=8  fpr=0.31217 theory=0.31245 1.2s
+  bloom bpe=4  k=10 fpr=0.42377 theory=0.42464 1.3s
+  bloom bpe=4  k=12 fpr=0.54251 theory=0.54182 1.8s
+  bloom bpe=6  k=1  fpr=0.15323 theory=0.15352 0.4s
+  bloom bpe=6  k=2  fpr=0.08104 theory=0.08035 0.7s
+  bloom bpe=6  k=3  fpr=0.06062 theory=0.06092 0.6s
+  bloom bpe=6  k=4  fpr=0.05656 theory=0.05606 0.7s
+  bloom bpe=6  k=5  fpr=0.05794 theory=0.05778 0.9s
+  bloom bpe=6  k=6  fpr=0.06392 theory=0.06380 1.0s
+  bloom bpe=6  k=7  fpr=0.07421 theory=0.07341 1.2s
+  bloom bpe=6  k=8  fpr=0.08714 theory=0.08648 1.2s
+  bloom bpe=6  k=10 fpr=0.12361 theory=0.12327 1.4s
+  bloom bpe=6  k=12 fpr=0.17455 theory=0.17465 1.6s
+  bloom bpe=8  k=1  fpr=0.11871 theory=0.11750 0.4s
+  bloom bpe=8  k=2  fpr=0.04877 theory=0.04893 0.6s
+  bloom bpe=8  k=3  fpr=0.03078 theory=0.03058 0.7s
+  bloom bpe=8  k=4  fpr=0.02396 theory=0.02397 0.8s
+  bloom bpe=8  k=5  fpr=0.02244 theory=0.02168 0.8s
+  bloom bpe=8  k=6  fpr=0.02199 theory=0.02158 0.9s
+  bloom bpe=8  k=7  fpr=0.02327 theory=0.02293 1.1s
+  bloom bpe=8  k=8  fpr=0.02516 theory=0.02549 1.2s
+  bloom bpe=8  k=10 fpr=0.03420 theory=0.03419 1.3s
+  bloom bpe=8  k=12 fpr=0.04809 theory=0.04833 1.7s
+  bloom bpe=10 k=1  fpr=0.09444 theory=0.09516 0.4s
+  bloom bpe=10 k=2  fpr=0.03295 theory=0.03286 0.5s
+  bloom bpe=10 k=3  fpr=0.01775 theory=0.01741 0.7s
+  bloom bpe=10 k=4  fpr=0.01171 theory=0.01181 0.7s
+  bloom bpe=10 k=5  fpr=0.00944 theory=0.00943 0.8s
+  bloom bpe=10 k=6  fpr=0.00843 theory=0.00844 0.9s
+  bloom bpe=10 k=7  fpr=0.00802 theory=0.00819 1.0s
+  bloom bpe=10 k=8  fpr=0.00853 theory=0.00846 1.3s
+  bloom bpe=10 k=10 fpr=0.00981 theory=0.01019 1.4s
+  bloom bpe=10 k=12 fpr=0.01351 theory=0.01356 1.5s
+  bloom bpe=12 k=1  fpr=0.07993 theory=0.07996 0.3s
+  bloom bpe=12 k=2  fpr=0.02405 theory=0.02357 0.5s
+  bloom bpe=12 k=3  fpr=0.01047 theory=0.01082 0.6s
+  bloom bpe=12 k=4  fpr=0.00654 theory=0.00646 0.7s
+  bloom bpe=12 k=5  fpr=0.00453 theory=0.00459 1.0s
+  bloom bpe=12 k=6  fpr=0.00377 theory=0.00371 1.0s
+  bloom bpe=12 k=7  fpr=0.00339 theory=0.00329 1.2s
+  bloom bpe=12 k=8  fpr=0.00319 theory=0.00314 1.4s
+  bloom bpe=12 k=10 fpr=0.00338 theory=0.00334 1.5s
+  bloom bpe=12 k=12 fpr=0.00426 theory=0.00407 1.6s
+  bloom bpe=16 k=1  fpr=0.06117 theory=0.06059 0.3s
+  bloom bpe=16 k=2  fpr=0.01393 theory=0.01381 0.4s
+  bloom bpe=16 k=3  fpr=0.00468 theory=0.00500 0.7s
+  bloom bpe=16 k=4  fpr=0.00244 theory=0.00239 0.8s
+  bloom bpe=16 k=5  fpr=0.00141 theory=0.00139 1.0s
+  bloom bpe=16 k=6  fpr=0.00093 theory=0.00094 1.0s
+  bloom bpe=16 k=7  fpr=0.00072 theory=0.00070 1.3s
+  bloom bpe=16 k=8  fpr=0.00063 theory=0.00057 1.5s
+  bloom bpe=16 k=10 fpr=0.00045 theory=0.00047 1.9s
+  bloom bpe=16 k=12 fpr=0.00042 theory=0.00047 1.8s
+[done] sweep_bloom.csv (79s)
+  cms cu=False w=64    d=1 mae= 15523.1 mre=1071.5224 0.5s
+  cms cu=False w=64    d=2 mae= 13759.8 mre=947.6130 0.6s
+  cms cu=False w=64    d=3 mae= 12865.4 mre=889.3599 0.7s
+  cms cu=False w=64    d=4 mae= 12314.0 mre=853.3200 0.9s
+  cms cu=False w=64    d=6 mae= 11735.4 mre=815.0133 1.1s
+  cms cu=False w=64    d=8 mae= 11235.4 mre=775.1094 1.3s
+  cms cu=False w=128   d=1 mae=  7732.3 mre=538.6655 0.5s
+  cms cu=False w=128   d=2 mae=  6434.1 mre=441.0981 0.6s
+  cms cu=False w=128   d=3 mae=  5795.9 mre=390.8802 0.7s
+  cms cu=False w=128   d=4 mae=  5418.5 mre=369.4109 0.9s
+  cms cu=False w=128   d=6 mae=  4984.7 mre=344.4122 1.1s
+  cms cu=False w=128   d=8 mae=  4654.6 mre=320.5591 1.2s
+  cms cu=False w=256   d=1 mae=  3877.8 mre=271.1132 0.4s
+  cms cu=False w=256   d=2 mae=  2919.8 mre=197.4390 0.6s
+  cms cu=False w=256   d=3 mae=  2499.4 mre=167.7243 0.7s
+  cms cu=False w=256   d=4 mae=  2235.9 mre=150.7778 0.8s
+  cms cu=False w=256   d=6 mae=  1940.2 mre=131.1040 1.0s
+  cms cu=False w=256   d=8 mae=  1754.3 mre=119.2633 1.3s
+  cms cu=False w=512   d=1 mae=  1974.6 mre=140.2831 0.5s
+  cms cu=False w=512   d=2 mae=  1243.4 mre=84.2613 0.7s
+  cms cu=False w=512   d=3 mae=   971.7 mre=65.9915 0.7s
+  cms cu=False w=512   d=4 mae=   819.4 mre=55.6389 0.9s
+  cms cu=False w=512   d=6 mae=   642.5 mre=43.4644 1.2s
+  cms cu=False w=512   d=8 mae=   539.3 mre=37.1236 1.5s
+  cms cu=False w=1024  d=1 mae=   980.6 mre=70.7762 0.5s
+  cms cu=False w=1024  d=2 mae=   515.8 mre=35.5844 0.6s
+  cms cu=False w=1024  d=3 mae=   342.2 mre=23.1503 0.8s
+  cms cu=False w=1024  d=4 mae=   253.8 mre=16.9450 0.9s
+  cms cu=False w=1024  d=6 mae=   162.4 mre=10.5807 1.2s
+  cms cu=False w=1024  d=8 mae=   116.6 mre=7.7759 1.4s
+  cms cu=False w=2048  d=1 mae=   486.7 mre=35.0277 0.5s
+  cms cu=False w=2048  d=2 mae=   188.0 mre=12.9703 0.6s
+  cms cu=False w=2048  d=3 mae=    95.8 mre=6.8103 0.8s
+  cms cu=False w=2048  d=4 mae=    55.6 mre=3.6376 0.9s
+  cms cu=False w=2048  d=6 mae=    23.0 mre=1.5744 1.3s
+  cms cu=False w=2048  d=8 mae=    11.2 mre=0.8683 1.5s
+  cms cu=False w=4096  d=1 mae=   249.8 mre=16.3880 0.5s
+  cms cu=False w=4096  d=2 mae=    57.3 mre=3.7568 0.6s
+  cms cu=False w=4096  d=3 mae=    17.8 mre=1.2042 0.8s
+  cms cu=False w=4096  d=4 mae=     8.5 mre=0.5465 0.8s
+  cms cu=False w=4096  d=6 mae=     1.5 mre=0.1440 1.1s
+  cms cu=False w=4096  d=8 mae=     0.3 mre=0.0061 1.4s
+  cms cu=False w=8192  d=1 mae=   123.9 mre=7.2511 0.5s
+  cms cu=False w=8192  d=2 mae=    17.7 mre=0.9482 0.7s
+  cms cu=False w=8192  d=3 mae=     3.6 mre=0.1504 0.7s
+  cms cu=False w=8192  d=4 mae=     1.0 mre=0.0328 0.8s
+  cms cu=False w=8192  d=6 mae=     0.0 mre=0.0010 1.1s
+  cms cu=False w=8192  d=8 mae=     0.0 mre=0.0000 1.4s
+  cms cu=True w=64    d=1 mae= 15523.1 mre=1071.5224 0.7s
+  cms cu=True w=64    d=2 mae=  9156.1 mre=648.4979 0.9s
+  cms cu=True w=64    d=3 mae=  7513.6 mre=535.4010 1.1s
+  cms cu=True w=64    d=4 mae=  6668.2 mre=477.2700 1.3s
+  cms cu=True w=64    d=6 mae=  5766.9 mre=415.1826 1.6s
+  cms cu=True w=64    d=8 mae=  5238.7 mre=378.7692 2.1s
+  cms cu=True w=128   d=1 mae=  7732.3 mre=538.6655 0.7s
+  cms cu=True w=128   d=2 mae=  4167.3 mre=300.8054 0.9s
+  cms cu=True w=128   d=3 mae=  3345.0 mre=245.4508 1.2s
+  cms cu=True w=128   d=4 mae=  2960.8 mre=219.9795 1.2s
+  cms cu=True w=128   d=6 mae=  2557.6 mre=192.9259 1.7s
+  cms cu=True w=128   d=8 mae=  2301.1 mre=175.4605 1.9s
+  cms cu=True w=256   d=1 mae=  3877.8 mre=271.1132 0.7s
+  cms cu=True w=256   d=2 mae=  1805.1 mre=135.1995 0.9s
+  cms cu=True w=256   d=3 mae=  1354.4 mre=106.2694 1.1s
+  cms cu=True w=256   d=4 mae=  1142.4 mre=92.3496 1.2s
+  cms cu=True w=256   d=6 mae=   925.7 mre=78.3061 1.7s
+  cms cu=True w=256   d=8 mae=   807.4 mre=70.2000 1.9s
+  cms cu=True w=512   d=1 mae=  1974.6 mre=140.2831 0.7s
+  cms cu=True w=512   d=2 mae=   746.1 mre=59.6287 0.9s
+  cms cu=True w=512   d=3 mae=   494.7 mre=43.0201 1.2s
+  cms cu=True w=512   d=4 mae=   375.8 mre=35.0367 1.4s
+  cms cu=True w=512   d=6 mae=   264.1 mre=26.4158 1.8s
+  cms cu=True w=512   d=8 mae=   209.0 mre=22.0908 2.3s
+  cms cu=True w=1024  d=1 mae=   980.6 mre=70.7762 0.8s
+  cms cu=True w=1024  d=2 mae=   296.7 mre=25.8245 1.1s
+  cms cu=True w=1024  d=3 mae=   161.1 mre=15.7793 1.1s
+  cms cu=True w=1024  d=4 mae=   104.5 mre=11.5539 1.5s
+  cms cu=True w=1024  d=6 mae=    58.4 mre=7.5251 1.9s
+  cms cu=True w=1024  d=8 mae=    38.0 mre=5.4077 2.4s
+  cms cu=True w=2048  d=1 mae=   486.7 mre=35.0277 1.0s
+  cms cu=True w=2048  d=2 mae=   104.6 mre=10.3168 1.0s
+  cms cu=True w=2048  d=3 mae=    42.6 mre=5.2861 1.2s
+  cms cu=True w=2048  d=4 mae=    21.4 mre=2.8909 1.3s
+  cms cu=True w=2048  d=6 mae=     7.0 mre=1.2564 1.7s
+  cms cu=True w=2048  d=8 mae=     3.3 mre=0.6746 2.3s
+  cms cu=True w=4096  d=1 mae=   249.8 mre=16.3880 0.8s
+  cms cu=True w=4096  d=2 mae=    30.4 mre=3.0643 0.9s
+  cms cu=True w=4096  d=3 mae=     7.0 mre=1.0468 1.1s
+  cms cu=True w=4096  d=4 mae=     3.2 mre=0.4723 1.3s
+  cms cu=True w=4096  d=6 mae=     0.4 mre=0.1268 1.7s
+  cms cu=True w=4096  d=8 mae=     0.0 mre=0.0040 2.0s
+  cms cu=True w=8192  d=1 mae=   123.9 mre=7.2511 0.7s
+  cms cu=True w=8192  d=2 mae=     9.3 mre=0.8046 0.9s
+  cms cu=True w=8192  d=3 mae=     1.3 mre=0.1312 1.1s
+  cms cu=True w=8192  d=4 mae=     0.3 mre=0.0248 1.2s
+  cms cu=True w=8192  d=6 mae=     0.0 mre=0.0002 1.7s
+  cms cu=True w=8192  d=8 mae=     0.0 mre=0.0000 2.0s
+[done] sweep_cms.csv (106s)
+  hll seed=0 users done
+  hll seed=0 movies done
+  hll seed=0 user_days done
+  hll seed=0 pairs done
+  hll seed=1 users done
+  hll seed=1 movies done
+  hll seed=1 user_days done
+  hll seed=1 pairs done
+  hll seed=2 users done
+  hll seed=2 movies done
+  hll seed=2 user_days done
+  hll seed=2 pairs done
+  hll seed=3 users done
+  hll seed=3 movies done
+  hll seed=3 user_days done
+  hll seed=3 pairs done
+  hll seed=4 users done
+  hll seed=4 movies done
+  hll seed=4 user_days done
+  hll seed=4 pairs done
+[done] sweep_hll.csv (25s)
+  reservoir k=100 R done
+  reservoir k=100 L done
+  reservoir k=1000 R done
+  reservoir k=1000 L done
+  reservoir k=10000 R done
+  reservoir k=10000 L done
+  reservoir k=100000 R done
+  reservoir k=100000 L done
+[done] sweep_reservoir.csv (16s)

@@ -1,0 +1,5 @@
+mmh3>=4.0
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+weasyprint>=60   # 보고서 PDF 생성용 (선택)
